@@ -15,5 +15,6 @@ const connectDB = async () => {
     console.error(" MongoDB connection error:", error);
   }
 };
+// connected moongo
 
 module.exports = connectDB;
